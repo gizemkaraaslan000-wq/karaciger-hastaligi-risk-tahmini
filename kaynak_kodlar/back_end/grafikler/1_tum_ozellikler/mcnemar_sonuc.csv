@@ -1,0 +1,14 @@
+﻿Bilgi,Değer
+1. Model,Rastgele Orman
+2. Model,Lojistik Regresyon
+1. Model F1-Skoru,0.8398
+2. Model F1-Skoru,0.8377
+İkisi de doğru (a),80
+Sadece Rastgele Orman doğru (b),8
+Sadece Lojistik Regresyon doğru (c),6
+İkisi de yanlış (d),23
+Yöntem,Kesin (binom) McNemar testi
+Test istatistiği,6.0
+p-değeri,0.7905
+Anlamlılık düzeyi,0.05
+Yorum,p >= 0.05: İki model arasındaki fark istatistiksel olarak anlamlı değildir (H0 reddedilemez).

@@ -1,0 +1,12 @@
+﻿Çıkarılan Özellik,F1-Skoru,Doğruluk,F1 Farkı,Doğruluk Farkı
+Yok (tüm özellikler),0.8035,0.7016,0.0,0.0
+Age,0.7873,0.681,-0.0161,-0.0206
+Gender,0.8059,0.705,0.0025,0.0034
+Total_Bilirubin,0.8012,0.6999,-0.0023,-0.0017
+Direct_Bilirubin,0.8071,0.7068,0.0037,0.0051
+Alkaline_Phosphotase,0.805,0.7016,0.0015,-0.0
+Alamine_Aminotransferase,0.7891,0.6844,-0.0143,-0.0172
+Aspartate_Aminotransferase,0.7978,0.6947,-0.0056,-0.0069
+Total_Protiens,0.7985,0.6965,-0.0049,-0.0051
+Albumin,0.7876,0.6827,-0.0158,-0.0189
+Albumin_and_Globulin_Ratio,0.804,0.7033,0.0005,0.0017

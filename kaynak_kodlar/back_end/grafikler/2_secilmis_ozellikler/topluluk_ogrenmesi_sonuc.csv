@@ -1,0 +1,5 @@
+﻿Yöntem,Model,Doğruluk,F1-Skoru
+Hold-Out,Voting (Soft),0.735,0.841
+Hold-Out,Stacking,0.7265,0.8333
+5-Fold CV,Voting (Soft),0.7136,0.8234
+5-Fold CV,Stacking,0.7222,0.8301

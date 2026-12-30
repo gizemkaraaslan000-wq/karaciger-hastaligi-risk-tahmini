@@ -1,0 +1,7 @@
+﻿Özellik,Ortalama |SHAP|
+Age,0.1211
+Alkaline_Phosphotase,0.0877
+Direct_Bilirubin,0.0718
+Total_Bilirubin,0.0513
+Aspartate_Aminotransferase,0.0415
+Alamine_Aminotransferase,0.026

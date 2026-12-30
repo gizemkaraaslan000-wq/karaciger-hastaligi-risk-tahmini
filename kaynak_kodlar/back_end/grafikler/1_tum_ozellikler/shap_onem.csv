@@ -1,0 +1,11 @@
+﻿Özellik,Ortalama |SHAP|
+Alkaline_Phosphotase,0.4135
+Age,0.3713
+Total_Bilirubin,0.3145
+Aspartate_Aminotransferase,0.2944
+Direct_Bilirubin,0.2604
+Alamine_Aminotransferase,0.2397
+Albumin,0.2193
+Total_Protiens,0.2163
+Albumin_and_Globulin_Ratio,0.1128
+Gender,0.0429

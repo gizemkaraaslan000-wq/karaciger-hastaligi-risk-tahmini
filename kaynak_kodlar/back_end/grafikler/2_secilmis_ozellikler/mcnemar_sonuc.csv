@@ -1,0 +1,14 @@
+﻿Bilgi,Değer
+1. Model,SVM
+2. Model,KNN
+1. Model F1-Skoru,0.83
+2. Model F1-Skoru,0.8287
+İkisi de doğru (a),75
+Sadece SVM doğru (b),8
+Sadece KNN doğru (c),11
+İkisi de yanlış (d),23
+Yöntem,Kesin (binom) McNemar testi
+Test istatistiği,8.0
+p-değeri,0.6476
+Anlamlılık düzeyi,0.05
+Yorum,p >= 0.05: İki model arasındaki fark istatistiksel olarak anlamlı değildir (H0 reddedilemez).
